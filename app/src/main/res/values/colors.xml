@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="verde_menta">#6DBF9E</color>
+    <color name="verde_oscuro">#3D8B6E</color>
+    <color name="azul_cielo">#7BC4D4</color>
+    <color name="azul_oscuro">#4A9DB5</color>
+    <color name="fondo_claro">#F0F7F4</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="texto_oscuro">#2C4A3E</color>
+    <color name="texto_gris">#888888</color>
+    <color name="black">@android:color/black</color>
+</resources>
